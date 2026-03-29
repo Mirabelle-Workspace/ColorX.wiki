@@ -1,5 +1,3 @@
-# Preferences Architecture
-
 ## How It Works
 
 - `useSyncExternalStore` hook (`usePreferences.ts`) manages state outside React so CSS classes apply before first paint
